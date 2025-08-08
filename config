@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/Adithya-12k/plivo-me23b003
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[user]
+	name = Adithya-12k
+	email = me23b003@smail.iitm.ac.in
